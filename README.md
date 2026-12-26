@@ -11,11 +11,11 @@ my first GitHub repository
 ### MS Word 
 Lab_Task_1: Formatted Word document
 
-###MS Excel
+### MS Excel
 Lab_task_2(i): Excel spreadsheet with data and formulas 
 Lab_task_2(ii): Excel spreadsheet with charts and analysis 
 
-###Snap! programming 
+### Snap! programming 
 Lab_task_3: Introductory snap program
 Lab_task_4(i):Snap programing task ,part 1 
 Lab_task_4(ii): Snap programing task,part 2 
@@ -29,7 +29,7 @@ Ms Excel
 Snap! 
 Git and GitHub
 
-##Goal
+## Goal
 To organize my lab work and improve my programming.
 
 [GitHub](https://GitHub.com) 
