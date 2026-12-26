@@ -26,7 +26,7 @@ Lab_task_6: Snap programming task
 ## Tools used 
 Ms Word 
 Ms Excel 
-Snap! 
+Snap
 Git and GitHub
 
 ## Goal
